@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De Nunzio | Negocios Inmobiliarios - Zona Sur</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (elegancia editorial como en su IG) e Inter (legibilidad) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#11100E',
+                            charcoal: '#1A1815',
+                            cream: '#F5EFE6',
+                            creamDark: '#EAE0D2',
+                            gold: '#C8A96A',
+                            goldLight: '#DFC48C',
+                            goldDark: '#A6884B',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-brand-cream font-sans antialiased selection:bg-brand-gold selection:text-brand-dark">
+
+    <!-- Barra Superior Minimalista (Sin distracciones, solo identidad y contacto directo) -->
+    <header class="sticky top-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-brand-gold/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+            <!-- Logo Tipográfico -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full border border-brand-gold/60 flex items-center justify-center bg-brand-charcoal group-hover:border-brand-gold transition-colors">
+                    <span class="font-serif text-brand-gold font-bold text-lg tracking-wider">DN</span>
+                </div>
+                <div>
+                    <span class="block font-serif text-xl sm:text-2xl tracking-wide text-brand-gold leading-none">De Nunzio</span>
+                    <span class="block text-[10px] uppercase tracking-[0.22em] text-brand-cream/70 mt-0.5">Negocios Inmobiliarios</span>
+                </div>
+            </a>
+
+            <!-- Acciones Rápidas -->
+            <div class="flex items-center gap-3">
+                <span class="hidden md:inline-block text-xs text-brand-cream/60 border-r border-brand-gold/20 pr-3">
+                    Martillero y Corredor Público · Mat. 7886
+                </span>
+                <a href="#contacto" class="bg-brand-gold hover:bg-brand-goldLight text-brand-dark font-medium text-xs sm:text-sm px-4 py-2.5 rounded-lg transition-all shadow-lg shadow-brand-gold/10">
+                    Consultar ahora
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION: Enfoque Dual (Propietarios & Compradores/Inversores) -->
+    <section class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-brand-gold/15">
+        <!-- Fondo decorativo sutil -->
+        <div class="absolute inset-0 z-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1920&q=80" 
+                 alt="Lotes y campos en Zona Sur" 
+                 onerror="this.style.display='none'"
+                 class="w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-gradient-to-b from-brand-dark via-brand-dark/90 to-brand-dark"></div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Columna Izquierda: Propuesta de Valor -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-charcoal border border-brand-gold/30 text-brand-gold text-xs tracking-wider uppercase mb-6">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                        <span>San Vicente · Pte. Perón · Zona Sur</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-brand-cream leading-[1.1] mb-6">
+                        Tu propiedad y tu inversión, <span class="italic text-brand-gold font-normal">en buenas manos.</span>
+                    </h1>
+
+                    <p class="text-brand-cream/80 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0 font-light">
+                        Acompañamiento profesional matriculado en la compra, venta y tasación de <strong class="text-brand-cream font-medium">lotes, casas y campos</strong>. Cada operación con firma, ética y respaldo legal hasta la escritura.
+                    </p>
+
+                    <!-- Indicadores de Confianza -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-brand-gold/20 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl text-brand-gold font-semibold">Mat. 7886</p>
+                            <p class="text-xs text-brand-cream/60 mt-0.5">Depto. Judicial La Plata</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl text-brand-gold font-semibold">+6.2K</p>
+                            <p class="text-xs text-brand-cream/60 mt-0.5">Comunidad en Zona Sur</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl text-brand-gold font-semibold">100%</p>
+                            <p class="text-xs text-brand-cream/60 mt-0.5">Gestión hasta escritura</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Formulario Interactivo de Conversión -->
+                <div id="contacto" class="lg:col-span-5">
+                    <div class="bg-brand-cream text-brand-dark rounded-2xl p-6 sm:p-8 shadow-2xl border border-brand-gold/40">
+                        <div class="text-center mb-6">
+                            <span class="text-[11px] uppercase tracking-[0.2em] text-brand-goldDark font-semibold">Atención Personalizada</span>
+                            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-dark mt-1">¿En qué podemos ayudarte?</h2>
+                            <p class="text-xs sm:text-sm text-brand-dark/70 mt-1">Completá tus datos y te respondemos directo por WhatsApp.</p>
+                        </div>
+
+                        <!-- Selector de Intención (Tabs) -->
+                        <div class="grid grid-cols-2 gap-2 p-1 bg-brand-creamDark rounded-xl mb-5" role="tablist">
+                            <button type="button" id="tab-vender" onclick="setIntent('tasacion')" 
+                                class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-medium transition-all bg-brand-dark text-brand-gold shadow">
+                                Quiero Tasar / Vender
+                            </button>
+                            <button type="button" id="tab-comprar" onclick="setIntent('comprar')" 
+                                class="py-2.5 px-3 rounded-lg text-xs sm:text-sm font-medium transition-all text-brand-dark/70 hover:text-brand-dark">
+                                Busco Lote / Casa
+                            </button>
+                        </div>
+
+                        <form id="leadForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <input type="hidden" id="intentInput" value="Solicitar Tasación / Vender">
+
+                            <div>
+                                <label for="nombre" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark/80 mb-1">Nombre y Apellido</label>
+                                <input type="text" id="nombre" required placeholder="Ej: Juan Pérez"
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-brand-dark/15 text-brand-dark placeholder-brand-dark/40 focus:outline-none focus:border-brand-goldDark text-sm">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label for="tipo" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark/80 mb-1">Tipo de Propiedad</label>
+                                    <select id="tipo" class="w-full px-3 py-3 rounded-xl bg-white border border-brand-dark/15 text-brand-dark focus:outline-none focus:border-brand-goldDark text-sm">
+                                        <option value="Lote / Terreno">Lote / Terreno</option>
+                                        <option value="Casa / Quinta">Casa / Quinta</option>
+                                        <option value="Campo / Hectáreas">Campo / Hectáreas</option>
+                                        <option value="Local / Alquiler">Local / Alquiler</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="zona" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark/80 mb-1">Zona de Interés</label>
+                                    <select id="zona" class="w-full px-3 py-3 rounded-xl bg-white border border-brand-dark/15 text-brand-dark focus:outline-none focus:border-brand-goldDark text-sm">
+                                        <option value="San Vicente">San Vicente</option>
+                                        <option value="Presidente Perón / Guernica">Pte. Perón / Guernica</option>
+                                        <option value="Brandsen / Cañuelas">Brandsen / Cañuelas</option>
+                                        <option value="Monte / Lobos / Roque Pérez">Monte / Lobos / R. Pérez</option>
+                                        <option value="Otra zona sur">Otra zona de Zona Sur</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="detalle" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark/80 mb-1" id="detalleLabel">Ubicación aproximada o medidas (Opcional)</label>
+                                <input type="text" id="detalle" placeholder="Ej: Barrio cerrado, lote de 10x30, anticipo disponible..."
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-brand-dark/15 text-brand-dark placeholder-brand-dark/40 focus:outline-none focus:border-brand-goldDark text-sm">
+                            </div>
+
+                            <button type="submit" 
+                                class="w-full py-3.5 px-6 rounded-xl bg-brand-dark hover:bg-brand-charcoal text-brand-gold font-medium text-sm sm:text-base flex items-center justify-center gap-2 transition-all shadow-lg cursor-pointer">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                <span id="submitBtnText">Pedir Tasación por WhatsApp</span>
+                            </button>
+                        </form>
+
+                        <p class="text-[11px] text-center text-brand-dark/60 mt-3 flex items-center justify-center gap-1.5">
+                            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-brand-goldDark"></i>
+                            Consulta 100% confidencial · Matías De Nunzio (Mat. 7886)
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN OPORTUNIDADES DESTACADAS (Basado en sus flyers reales de lotes y financiación) -->
+    <section class="py-16 sm:py-20 bg-brand-charcoal border-b border-brand-gold/15">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs uppercase tracking-[0.22em] text-brand-gold font-medium">Oportunidades en Zona Sur</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-brand-cream mt-2">
+                    Tu lote propio con financiación real
+                </h2>
+                <p class="text-brand-cream/70 text-sm sm:text-base mt-3 font-light">
+                    Desarrollos seleccionados con entorno natural, excelente conectividad y planes de acceso pensados para vivienda permanente o inversión.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Card 1: Loteo / Preventa -->
+                <div class="bg-brand-dark rounded-2xl overflow-hidden border border-brand-gold/20 flex flex-col justify-between group hover:border-brand-gold/50 transition-all">
+                    <div>
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Lotes en San Vicente" 
+                                 onerror="this.src='https://placehold.co/600x400/1A1815/C8A96A?text=Lotes+San+Vicente'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-brand-dark/90 text-brand-gold text-[11px] font-medium px-3 py-1 rounded-full border border-brand-gold/40">
+                                Plan de Acceso
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-xs text-brand-gold uppercase tracking-wider mb-1">San Vicente · Zona Sur</p>
+                            <h3 class="font-serif text-2xl text-brand-cream font-semibold mb-2">Lotes con Anticipo y Cuotas</h3>
+                            <p class="text-sm text-brand-cream/70 font-light mb-4">
+                                Lotes amplios (ej. 10x30 m) en entorno verde y consolidado. Ideal para proyectar tu casa o resguardar capital.
+                            </p>
+                            <div class="bg-brand-charcoal p-3.5 rounded-xl border border-brand-gold/15 mb-4">
+                                <div class="flex justify-between items-center text-xs text-brand-cream/70 mb-1">
+                                    <span>Anticipo desde</span>
+                                    <span class="text-brand-gold font-semibold">Financiación directa</span>
+                                </div>
+                                <p class="font-serif text-2xl text-brand-cream font-bold">USD 3.000 <span class="text-xs font-sans font-normal text-brand-cream/60">+ cuotas fijas</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="consultarOportunidad('Lotes con Anticipo USD 3.000 en San Vicente')" 
+                            class="w-full py-2.5 px-4 rounded-xl border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark text-sm font-medium transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Recibir ubicación y planos</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Barrio Amanecer / Desarrollos -->
+                <div class="bg-brand-dark rounded-2xl overflow-hidden border border-brand-gold/20 flex flex-col justify-between group hover:border-brand-gold/50 transition-all">
+                    <div>
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Desarrollo Residencial" 
+                                 onerror="this.src='https://placehold.co/600x400/1A1815/C8A96A?text=Desarrollo+Residencial'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-brand-gold text-brand-dark text-[11px] font-semibold px-3 py-1 rounded-full">
+                                Destacado
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-xs text-brand-gold uppercase tracking-wider mb-1">Pte. Perón · Corredor Verde</p>
+                            <h3 class="font-serif text-2xl text-brand-cream font-semibold mb-2">Desarrollo Residencial Amanecer</h3>
+                            <p class="text-sm text-brand-cream/70 font-light mb-4">
+                                Lotes listos para escriturar o posesión inmediata. Excelente acceso a rutas principales y centros comerciales.
+                            </p>
+                            <ul class="space-y-1.5 text-xs text-brand-cream/80 mb-4">
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-gold"></i> Documentación verificada</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-gold"></i> Visitas guiadas todos los días</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="consultarOportunidad('Desarrollo Residencial Amanecer / Pte. Perón')" 
+                            class="w-full py-2.5 px-4 rounded-xl border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark text-sm font-medium transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Consultar disponibilidad</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Casas, Quintas y Campos -->
+                <div class="bg-brand-dark rounded-2xl overflow-hidden border border-brand-gold/20 flex flex-col justify-between group hover:border-brand-gold/50 transition-all">
+                    <div>
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80" 
+                                 alt="Casas y Campos" 
+                                 onerror="this.src='https://placehold.co/600x400/1A1815/C8A96A?text=Casas+y+Campos'"
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-brand-dark/90 text-brand-gold text-[11px] font-medium px-3 py-1 rounded-full border border-brand-gold/40">
+                                Cartera Exclusiva
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-xs text-brand-gold uppercase tracking-wider mb-1">Brandsen · Cañuelas · Monte</p>
+                            <h3 class="font-serif text-2xl text-brand-cream font-semibold mb-2">Casas, Quintas y Hectáreas</h3>
+                            <p class="text-sm text-brand-cream/70 font-light mb-4">
+                                Selección de propiedades residenciales, quintas de fin de semana y fracciones rurales en toda la región.
+                            </p>
+                            <ul class="space-y-1.5 text-xs text-brand-cream/80 mb-4">
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-gold"></i> Análisis de títulos y planos</li>
+                                <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-brand-gold"></i> Asesoramiento integral</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="consultarOportunidad('Casas, Quintas o Hectáreas en Zona Sur')" 
+                            class="w-full py-2.5 px-4 rounded-xl border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark text-sm font-medium transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                            <span>Solicitar catálogo activo</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN MÉTODO DE VENTA PARA PROPIETARIOS (Inspirado en su post "01 Tasación, 02 Publicación, 03 Escritura") -->
+    <section class="py-16 sm:py-24 bg-brand-cream text-brand-dark">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs uppercase tracking-[0.22em] text-brand-goldDark font-semibold">Vendé con nosotros</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brand-dark mt-2">
+                    ¿Cuánto vale <span class="italic font-normal text-brand-goldDark">tu propiedad?</span>
+                </h2>
+                <p class="text-brand-dark/75 text-sm sm:text-base mt-3">
+                    Nuestro método de trabajo combina valoración profesional con difusión estratégica para concretar operaciones seguras y en tiempos reales.
+                </p>
+            </div>
+
+            <!-- 3 Pasos Exactos de su identidad -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-7 rounded-2xl border border-brand-dark/10 shadow-sm">
+                    <span class="font-serif text-4xl text-brand-goldDark font-bold block mb-3">01</span>
+                    <h3 class="font-serif text-2xl font-bold text-brand-dark mb-2">Tasación</h3>
+                    <p class="text-sm text-brand-dark/75 leading-relaxed">
+                        Valor real de mercado por escrito, firmado por martillero público y basado en operaciones comparables reales de la zona.
+                    </p>
+                </div>
+
+                <div class="bg-white p-7 rounded-2xl border border-brand-dark/10 shadow-sm">
+                    <span class="font-serif text-4xl text-brand-goldDark font-bold block mb-3">02</span>
+                    <h3 class="font-serif text-2xl font-bold text-brand-dark mb-2">Publicación</h3>
+                    <p class="text-sm text-brand-dark/75 leading-relaxed">
+                        Presentación profesional, difusión en portales líderes, redes sociales segmentadas y filtro previo de compradores reales.
+                    </p>
+                </div>
+
+                <div class="bg-white p-7 rounded-2xl border border-brand-dark/10 shadow-sm">
+                    <span class="font-serif text-4xl text-brand-goldDark font-bold block mb-3">03</span>
+                    <h3 class="font-serif text-2xl font-bold text-brand-dark mb-2">Escritura</h3>
+                    <p class="text-sm text-brand-dark/75 leading-relaxed">
+                        Negociación transparente, redacción de reserva/boleto y acompañamiento legal presencial hasta la firma de escritura.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bloque de Autoridad / Perfil de Matías -->
+            <div class="mt-14 bg-brand-dark text-brand-cream rounded-2xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="space-y-3 text-center md:text-left max-w-xl">
+                    <span class="text-xs uppercase tracking-[0.2em] text-brand-gold">Respaldo Profesional</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-semibold">Matías Javier De Nunzio</h3>
+                    <p class="text-sm text-brand-cream/80 font-light leading-relaxed">
+                        Martillero y Corredor Público (Matrícula 7886 - Departamento Judicial La Plata). Especialista en tierras, desarrollos urbanos y operaciones inmobiliarias en San Vicente, Presidente Perón y corredor sur.
+                    </p>
+                    <div class="pt-2 flex flex-wrap justify-center md:justify-start gap-2 text-xs text-brand-gold">
+                        <span class="px-3 py-1 rounded-full bg-brand-charcoal border border-brand-gold/30">Ética</span>
+                        <span class="px-3 py-1 rounded-full bg-brand-charcoal border border-brand-gold/30">Profesionalismo</span>
+                        <span class="px-3 py-1 rounded-full bg-brand-charcoal border border-brand-gold/30">Calidad humana</span>
+                    </div>
+                </div>
+                <div class="shrink-0">
+                    <a href="#contacto" onclick="setIntent('tasacion')" class="inline-flex items-center gap-2 bg-brand-gold hover:bg-brand-goldLight text-brand-dark font-semibold px-6 py-3.5 rounded-xl transition-all">
+                        <span>Solicitar tasación sin cargo</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES (Acordeón limpio) -->
+    <section class="py-16 bg-brand-dark border-t border-brand-gold/15">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <h2 class="font-serif text-3xl text-center text-brand-cream mb-8">Preguntas Frecuentes</h2>
+            <div class="space-y-3">
+                <details class="group bg-brand-charcoal rounded-xl border border-brand-gold/20 p-5 cursor-pointer">
+                    <summary class="flex items-center justify-between font-medium text-brand-cream list-none">
+                        <span>¿En qué localidades trabajan?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-gold group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-sm text-brand-cream/75 mt-3 leading-relaxed font-light">
+                        Nuestra base operativa está en San Vicente y Presidente Perón (Guernica), abarcando también Brandsen, General Paz, Cañuelas, Monte, Lobos, Roque Pérez, Saladillo, Magdalena y Punta Indio.
+                    </p>
+                </details>
+
+                <details class="group bg-brand-charcoal rounded-xl border border-brand-gold/20 p-5 cursor-pointer">
+                    <summary class="flex items-center justify-between font-medium text-brand-cream list-none">
+                        <span>¿Cómo son los planes de financiación para lotes?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-gold group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-sm text-brand-cream/75 mt-3 leading-relaxed font-light">
+                        Contamos con desarrollos que permiten ingresar con un anticipo accesible (desde USD 3.000 según el emprendimiento) y financiar el saldo en cuotas fijas o ajustables a medida. Consultanos para enviarte el detalle actualizado de cada loteo.
+                    </p>
+                </details>
+
+                <details class="group bg-brand-charcoal rounded-xl border border-brand-gold/20 p-5 cursor-pointer">
+                    <summary class="flex items-center justify-between font-medium text-brand-cream list-none">
+                        <span>¿La tasación de mi propiedad tiene algún costo?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-gold group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-sm text-brand-cream/75 mt-3 leading-relaxed font-light">
+                        Las tasaciones orientativas para comercialización con nuestra inmobiliaria se realizan sin cargo. En caso de requerir una tasación judicial o bancaria formal con firma certificada, te informamos los honorarios previamente.
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-charcoal border-t border-brand-gold/20 py-10 text-center sm:text-left">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div>
+                <p class="font-serif text-xl text-brand-gold">De Nunzio Negocios Inmobiliarios</p>
+                <p class="text-xs text-brand-cream/60 mt-1">Matías Javier De Nunzio · Martillero y Corredor Público · Mat. 7886</p>
+                <p class="text-xs text-brand-cream/50 mt-0.5">WhatsApp: 11-2742-4512 · @matulotes.ok</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://instagram.com/matulotes.ok" target="_blank" rel="noopener noreferrer" 
+                   class="px-4 py-2 rounded-lg border border-brand-gold/30 text-xs text-brand-cream hover:border-brand-gold hover:text-brand-gold transition-colors">
+                    Instagram
+                </a>
+                <a href="https://wa.me/5491127424512?text=Hola%20Mat%C3%ADas,%20te%20contacto%20desde%20la%20web%20por%20una%20consulta%20inmobiliaria." target="_blank" rel="noopener noreferrer"
+                   class="px-4 py-2 rounded-lg bg-brand-gold text-brand-dark font-medium text-xs hover:bg-brand-goldLight transition-colors">
+                    WhatsApp Directo
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP (Teléfono real extraído de los flyers: 11-2742-4512) -->
+    <a href="https://wa.me/5491127424512?text=Hola%20Mat%C3%ADas,%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20hacer%20una%20consulta." 
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp"
+       class="fixed bottom-5 right-5 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white p-3.5 sm:px-5 sm:py-3.5 rounded-full shadow-2xl flex items-center gap-2.5 transition-transform hover:scale-105">
+        <i data-lucide="message-circle" class="w-6 h-6 fill-current"></i>
+        <span class="hidden sm:inline font-medium text-sm">Hablemos por WhatsApp</span>
+    </a>
+
+    <!-- Toast de confirmación (Sin alert()) -->
+    <div id="toast" class="fixed bottom-20 right-5 z-50 bg-brand-cream text-brand-dark border border-brand-gold px-4 py-3 rounded-xl shadow-xl text-sm hidden items-center gap-2">
+        <i data-lucide="check-circle" class="w-4 h-4 text-green-700"></i>
+        <span>Redirigiendo a WhatsApp con tu consulta...</span>
+    </div>
+
+    <script>
+        // Inicializar iconos Lucide
+        lucide.createIcons();
+
+        // Número oficial de De Nunzio Negocios Inmobiliarios (extraído de las imágenes)
+        const WHATSAPP_NUMBER = "5491127424512";
+
+        // Cambiar entre pestaña "Tasar/Vender" y "Comprar Lote/Casa"
+        function setIntent(mode) {
+            const tabVender = document.getElementById('tab-vender');
+            const tabComprar = document.getElementById('tab-comprar');
+            const intentInput = document.getElementById('intentInput');
+            const detalleLabel = document.getElementById('detalleLabel');
+            const detalleInput = document.getElementById('detalle');
+            const submitBtnText = document.getElementById('submitBtnText');
+
+            if (mode === 'tasacion') {
+                tabVender.className = "py-2.5 px-3 rounded-lg text-xs sm:text-sm font-medium transition-all bg-brand-dark text-brand-gold shadow";
+                tabComprar.className = "py-2.5 px-3 rounded-lg text-xs sm:text-sm font-medium transition-all text-brand-dark/70 hover:text-brand-dark";
+                intentInput.value = "Solicitar Tasación / Vender mi propiedad";
+                detalleLabel.textContent = "Ubicación aproximada o medidas (Opcional)";
+                detalleInput.placeholder = "Ej: Lote de 10x30 en San Vicente, casa a reciclar...";
+                submitBtnText.textContent = "Pedir Tasación por WhatsApp";
+            } else {
+                tabComprar.className = "py-2.5 px-3 rounded-lg text-xs sm:text-sm font-medium transition-all bg-brand-dark text-brand-gold shadow";
+                tabVender.className = "py-2.5 px-3 rounded-lg text-xs sm:text-sm font-medium transition-all text-brand-dark/70 hover:text-brand-dark";
+                intentInput.value = "Comprar / Invertir en propiedad";
+                detalleLabel.textContent = "¿Buscás financiación o compra contado? (Opcional)";
+                detalleInput.placeholder = "Ej: Busco lote con anticipo y cuotas en Zona Sur...";
+                submitBtnText.textContent = "Consultar Opciones por WhatsApp";
+            }
+        }
+
+        // Enviar datos del formulario directamente armando el mensaje de WhatsApp
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const intent = document.getElementById('intentInput').value;
+            const nombre = document.getElementById('nombre').value.trim();
+            const tipo = document.getElementById('tipo').value;
+            const zona = document.getElementById('zona').value;
+            const detalle = document.getElementById('detalle').value.trim();
+
+            let mensaje = `Hola Matías, soy *${nombre}*. Te contacto desde la web.\n\n`;
+            mensaje += `• *Motivo:* ${intent}\n`;
+            mensaje += `• *Propiedad:* ${tipo}\n`;
+            mensaje += `• *Zona:* ${zona}\n`;
+            if (detalle) {
+                mensaje += `• *Detalle:* ${detalle}\n`;
+            }
+
+            showToast();
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensaje)}`;
+            setTimeout(() => {
+                window.open(url, '_blank', 'noopener,noreferrer');
+            }, 400);
+        }
+
+        // Consulta directa desde las tarjetas de oportunidades
+        function consultarOportunidad(tituloOportunidad) {
+            const mensaje = `Hola Matías, me interesa recibir más información, ubicación y valores sobre: *${tituloOportunidad}*.`;
+            showToast();
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensaje)}`;
+            setTimeout(() => {
+                window.open(url, '_blank', 'noopener,noreferrer');
+            }, 350);
+        }
+
+        function showToast() {
+            const toast = document.getElementById('toast');
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
